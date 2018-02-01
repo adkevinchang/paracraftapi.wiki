@@ -383,7 +383,7 @@ Entity:ClearTimeEvent()
 
 ----------------------------
 Entity:SetTime(time)
-获得实体的本地时间
+设置实体的本地时间
 
 ----------------------------
 Entity:Say(text, duration, bAbove3D)
