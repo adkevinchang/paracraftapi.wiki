@@ -429,12 +429,16 @@ EntityManager.GetLastTriggerEntity()
 获得最后一次进行操作的实体
 
 ---------------------------
-EntityManager.GetPlayer()
-获得玩家
+EntityManager.GetPlayer(name)
+通过玩家名字获得玩家
 
 --------------------------
 EntityManager.AddObject(entity)
 将实体的相关信息添加到实体管理器中
+
+--------------------------
+EntityManager.GetFocus()
+获得当前控制的实体
 
 ---------------------------
 EntityManager.GetBlockEntity(x, y, z)
