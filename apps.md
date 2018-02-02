@@ -80,6 +80,18 @@ BlockEngine:SetBlock(x,y,z,block_id, block_data, flag, entity_data)
 --------------------------------
 BlockEngine:GetBlockId(x,y,z)
 根据坐标获得模块的id
+
+-----------------------------
+BlockEngine:SetBlockData(x,y,z,block_data, flag)
+设置给定坐标位置模块的数据（例如模块的颜色）
+
+-----------------------------
+BlockEngine:GetAllBlocksInfoInAABB(aabb)
+获得给定区域所有模块的完整信息（坐标、id、数据）
+
+------------------------------
+BlockEngine:GetBlockFull(x,y,z)
+获得给定坐标位置模块的完整信息
  
 ```
 
@@ -631,6 +643,15 @@ ItemStack:SetTooltip(value)
 ```
 (gl)script/apps/Aries/Creator/Game/Items/InventoryBase.lua")
 commonlib.gettable("MyCompany.Aries.Game.Items.InventoryBase")
+
+```
+
+### ItemColorBlock
+> 可改变颜色的模块类
+
+```
+ItemColorBlock:PaintBlock(x,y,z, color)
+改变指定坐标位置的模块颜色
 
 ```
 
