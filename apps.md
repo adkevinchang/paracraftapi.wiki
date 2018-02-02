@@ -533,6 +533,10 @@ commonlib.gettable("MyCompany.Aries.Game.block_types")
 block_types.get(id)
 通过模块的id获得模块
 
+-------------------
+block_types.GetItemClass(class_name)
+通过类对象名获得物品类
+
 ```
 
 ### block
