@@ -123,6 +123,23 @@ ToolBase.Connect(sender, signal, receiver, slot, connection_type)
 	end
  
 ```
+### Color
+> 颜色类
+
+```
+(gl)script/ide/System/Core/Color.lua")
+commonlib.gettable("System.Core.Color")
+
+```
+
+**公共方法**
+
+```
+Color.ToValue(color)
+将以#开头的字符串转换成以0x开头
+
+```
+
 ## ide->System->Util
 >
 
