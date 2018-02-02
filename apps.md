@@ -64,6 +64,22 @@ GameLogic.GetHomePosition()
 -------------------------
 GameLogic.SetHomePosition(x,y,z)
 设置玩家的出生点
+
+-------------------------
+GameLogic.GetWorld()
+获得当前的世界
+
+-------------------------
+GameLogic.GetPlayer()
+获得当前的玩家
+
+-------------------------
+GameLogic.PlayAnimation(params)
+让玩家执行特定的动作
+
+-------------------------
+GameLogic.TeleportPlayer(x, y, z)
+将当前玩家传送到指定的坐标点
  
 ```
 
@@ -485,9 +501,33 @@ EntityManager.AddObject(entity)
 EntityManager.GetFocus()
 获得当前控制的实体
 
+--------------------------
+EntityManager.SetFocus(entity)
+设置实体被控制
+
 ---------------------------
 EntityManager.GetBlockEntity(x, y, z)
 获得指定坐标位置的实体
+
+--------------------------
+EntityManager.GetItemCount(item_id)
+通过模块的id获得对应模块的数量
+
+-------------------------
+EntityManager.AddEntityCount(item_id, delta_count)
+增加相应实体的数量
+
+-------------------------
+EntityManager.RemoveObject(entity)
+将实体从管理器中销毁
+
+-------------------------
+EntityManager.HasEntityInBlock(bx, by, bz)
+判断在给定的坐标位置是否有实体
+
+-------------------------
+EntityManager.GetEntitiesInBlock(bx, by, bz)
+获得指定位置的所有实体
 
 ```
 
