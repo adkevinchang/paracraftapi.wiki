@@ -48,6 +48,10 @@ GameLogic.RunCommand(...)
 GameLogic.GetSkyEntity()
 获得天空实体
 
+-----------------------
+GameLogic.GetBlockInRightHand()
+返回玩家右手上的模块id
+
 ------------------------
 
 GameLogic.GetWorldDirectory()
