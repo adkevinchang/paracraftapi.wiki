@@ -737,6 +737,12 @@ LocalTextures:GetByFileName(filename)
     参数
     	fill_block_id -- 所要填充的模块id
 
+```
+SelectBlocks.ReplaceBlocks(from_block_id, to_block_id)
+将所选区域的一种模块换成另一种模块
+
+```
+
 
 
 
