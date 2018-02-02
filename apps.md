@@ -56,6 +56,14 @@ GameLogic.GetBlockInRightHand()
 
 GameLogic.GetWorldDirectory()
 获得当前世界的目录
+
+-------------------------
+GameLogic.GetHomePosition()
+获得玩家的出生点
+
+-------------------------
+GameLogic.SetHomePosition(x,y,z)
+设置玩家的出生点
  
 ```
 
@@ -279,6 +287,23 @@ HttpFiles.GetHttpFilePath(url, callbackFunc, bCache)
 
 ```
 
+### Files
+> 文件类
+
+```
+(gl)script/apps/Aries/Creator/Game/Common/Files.lua")
+commonlib.gettable("MyCompany.Aries.Game.Common.Files")
+
+```
+
+**公共方法**
+
+```
+Files.GetWorldFilePath(any_filename, search_folder, bCache)
+获得文件名的路径
+
+```
+
 ## apps->Aries->Creator->Game->Tasks
 
 ### TaskManager
@@ -420,6 +445,10 @@ Entity:SetSpeedScale(value)
 Entity:SetFocus()
 设置玩家被控制
 
+---------------------------
+Entity:SetScaling(v)
+设置玩家的模型缩放
+
 ----------------------------
 
 Entity:SetSurfaceDecay(surface_decay)
@@ -459,6 +488,27 @@ EntityManager.GetFocus()
 ---------------------------
 EntityManager.GetBlockEntity(x, y, z)
 获得指定坐标位置的实体
+
+```
+
+### EntityPlayer
+> 玩家实体类
+
+```
+(gl)script/apps/Aries/Creator/Game/Entity/EntityPlayer.lua")
+commonlib.gettable("MyCompany.Aries.Game.EntityManager.EntityPlayer")
+
+```
+
+**公共方法**
+
+```
+Entity:SetBlockInRightHand(blockid_or_item_stack)
+在玩家的右手添加模块
+
+-----------------------------
+Entity:SetSkin(skin, bIgnoreSetSkinId)
+设置玩家的皮肤材质
 
 ```
 
@@ -646,15 +696,6 @@ commonlib.gettable("MyCompany.Aries.Game.Items.InventoryBase")
 
 ```
 
-### ItemColorBlock
-> 可改变颜色的模块类
-
-```
-ItemColorBlock:PaintBlock(x,y,z, color)
-改变指定坐标位置的模块颜色
-
-```
-
 **公共方法**
 ```
  InventoryBase:ClearItems(item_id, item_count, from_slot_id, to_slot_id)
@@ -679,6 +720,19 @@ InventoryBase:OnInventoryChanged(slot_index)
 -------------------------------------
 InventoryBase:GetItemInRightHand()
 获得右手上的物品
+
+------------------------------------
+InventoryBase:GetItem(slot_index)
+获得给定槽的物品
+
+```
+
+### ItemColorBlock
+> 可改变颜色的模块类
+
+```
+ItemColorBlock:PaintBlock(x,y,z, color)
+改变指定坐标位置的模块颜色
 
 ```
 
