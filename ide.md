@@ -195,6 +195,11 @@ ShapeAABB:GetMin()
 ShapeAABB:GetMax()
 获得边界框的最大点
 
+-------------------
+ShapeAABB:SetPointAABB(pt)
+ShapeAABB:Extend(vector_or_x, y, z)
+同时使用用于获得所选的AABB区域
+
 ```
 
 
