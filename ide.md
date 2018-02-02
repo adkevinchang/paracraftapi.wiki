@@ -174,6 +174,29 @@ Filters:apply_filters( tag, value, ... )
  
 ```
 
+## ide->math
+>
+
+### ShapeAABB
+> 轴对齐矩形边界框类
+
+```
+(gl)script/ide/math/ShapeAABB.lua")
+commonlib.gettable("mathlib.ShapeAABB")
+
+```
+**公共方法**
+
+```
+ShapeAABB:GetMin()
+获得边界框的最小点
+
+-------------------
+ShapeAABB:GetMax()
+获得边界框的最大点
+
+```
+
 
 
 
