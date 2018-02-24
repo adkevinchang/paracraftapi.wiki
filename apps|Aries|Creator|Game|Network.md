@@ -10,16 +10,13 @@ local NetworkMain = commonlib.gettable("MyCompany.Aries.Game.Network.NetworkMain
 
 **公共方法**
 ```
-WorldCommon.SaveWorld()
-保存世界，无论世界是否有修改
+NetworkMain:StartServer(host, port)
 
 ------------------------
-WorldCommon.SavePreviewImageIfNot()
-保存预览图片
+NetworkMain:Connect(ip, port, username, password, tunnelClient)
 
 ------------------------
-WorldCommon.SaveWorldTag()
-保存世界信息到tag.xml文件
+NetworkMain:Disconnect()
 
  
 ```
