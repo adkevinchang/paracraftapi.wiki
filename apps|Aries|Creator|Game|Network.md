@@ -88,4 +88,31 @@ WorldServer:CreateAdminPlayer()
 
 ------------------------
 ```
+### WorldClient
+>空间世界的客户端
+```
+"(gl)script/apps/Aries/Creator/Game/Network/WorldClient.lua";
+local WorldClient = commonlib.gettable("MyCompany.Aries.Game.Network.WorldClient");
+```
+
+**公共方法**
+
+```
+WorldClient:Init(name)
+世界客户端的初始化
+
+参数
+   name:string -- 世界名
+
+------------------------
+
+WorldClient:Login(params)
+客户端登录到指定服务器
+
+参数
+   params:table -- 登录的参数对象表 如：{ip, port, thread, username, password, name, tunnelClient}
+
+```
+### NetClientHandler
+>连接客户端的逻辑处理类
 
