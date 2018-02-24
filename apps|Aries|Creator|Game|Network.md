@@ -116,3 +116,8 @@ WorldClient:Login(params)
 ### NetClientHandler
 >连接客户端的逻辑处理类
 
+```
+(gl)script/apps/Aries/Creator/Game/Network/NetClientHandler.lua;
+local NetClientHandler = commonlib.gettable("MyCompany.Aries.Game.Network.NetClientHandler");
+```
+
