@@ -58,4 +58,18 @@ ServerManager:Shutdown()
 服务器关闭并清除用户
 
 ```
+### WorldServer
+>空间世界服务类
+
+```
+(gl)script/apps/Aries/Creator/Game/Network/WorldServer.lua;
+local WorldServer = commonlib.gettable("MyCompany.Aries.Game.Network.WorldServer");
+```
+**公共方法**
+```
+WorldServer:Init(name, worldpath, server_manager, save_handler)
+
+------------------------
+WorldServer:CreateAdminPlayer()
+```
 
