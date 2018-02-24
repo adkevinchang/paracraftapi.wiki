@@ -112,6 +112,7 @@ WorldClient:Login(params)
 参数
    params:table -- 登录的参数对象表 如：{ip, port, thread, username, password, name, tunnelClient}
 
+------------------------
 ```
 ### NetClientHandler
 >连接客户端的逻辑处理类
@@ -119,5 +120,144 @@ WorldClient:Login(params)
 ```
 (gl)script/apps/Aries/Creator/Game/Network/NetClientHandler.lua;
 local NetClientHandler = commonlib.gettable("MyCompany.Aries.Game.Network.NetClientHandler");
+```
+**公共方法**
+```
+NetClientHandler:Init(ip, port, username, password, worldClient, tunnelClient)
+网络客户端处理类初始化
+参数
+   ip:string -- ip地址
+   port:string --端口
+   username:string --用户名
+   password:string --密码
+   worldClient:class --世界客户端对象
+   tunnelClient:class --通道客户端
+
+------------------------
+
+
+
+```
+### ConnectionTCP
+>tcp连接对象处理类
+
+```
+(gl)script/apps/Aries/Creator/Game/Network/ConnectionTCP.lua;
+local ConnectionTCP = commonlib.gettable("MyCompany.Aries.Game.Network.ConnectionTCP");
+```
+**公共方法**
+```
+ConnectionTCP:Init(nid, thread, net_handler, tunnelClient)
+tcp连接的初始化（线程，通道对象，网络处理对象的设置，连接与数据发送作用）
+
+参数
+   nid:string -- nid对象
+   thread:string --线程对象
+   net_handler：class --网络处理对象
+   tunnelClient：class --通道对象类
+
+------------------------
+
+ConnectionTCP:OnConnectionLost(reason)
+tcp连接的断开连接
+
+参数
+   reason:string -- 断开连接原因
+
+------------------------
+
+ConnectionTCP:AddToSendQueue(msg, neuronfile)
+tcp连接的添加发送队列
+
+参数
+   msg:string -- 消息发送名称
+
+------------------------
+
+ConnectionTCP:OnNetReceive(msg)
+tcp连接接受到数据处理
+
+参数
+   msg:string -- 接受消息名称
+
+------------------------
+
+ConnectionTCP:Connect(timeout, callback_func)
+tcp连接对象的连接回调
+
+参数
+   timeout:number   -- 时间延迟连接处理
+   callback_func:function   --回调函数
+
+------------------------
+
+ConnectionTCP:Send(msg, neuronfile)
+tcp连接对象的发送消息
+
+参数
+   msg:string   -- 时间延迟连接处理
+   neuronfile:class   --
+
+------------------------
+```
+### Packet
+>tcp通讯数据包基础类
+
+```
+"(gl)script/apps/Aries/Creator/Game/Network/Packets/Packet.lua";
+local Packet = commonlib.gettable("MyCompany.Aries.Game.Network.Packets.Packet");
+```
+**公共方法**
+```
+Packet:ReadPacket(msg)
+数据包消息读取处理
+
+参数
+   msg:string   --数据消息名称
+
+------------------------
+
+Packet:ProcessPacket(net_handler)
+数据包的逻辑处理
+
+参数
+   net_handler:class   --网络处理类
+
+------------------------
+
+Packet:Send(connection)
+数据包的发送处理
+
+参数
+   connection:class   --tcp连接对象的处理
+
+------------------------
+```
+### PacketAuthUser
+>用户对象数据包类
+```
+(gl)script/apps/Aries/Creator/Game/Network/Packets/PacketAuthUser.lua;
+local Packets = commonlib.gettable("MyCompany.Aries.Game.Network.Packets");
+local packet = Packets.PacketAuthUser:new():Init(reason);
+```
+**公共方法**
+```
+PacketAuthUser:Init(username, password, result, serverInfo)
+对象的初始化处理并赋值
+
+参数
+   username:string   --用户名
+   password:string --登录密码
+   result:string --数据结果
+   serverInfo:table --服务信息
+
+------------------------
+
+PacketAuthUser:ProcessPacket(net_handler)
+对象数据包的处理
+
+参数
+   net_handler:class    --该处理对象
+
 ```
 
