@@ -33,3 +33,29 @@ NetworkMain:Disconnect()
  
 ```
 
+###ServerManager
+>服务器管理类
+
+```
+(gl)script/apps/Aries/Creator/Game/Network/ServerManager.lua
+local ServerManager = commonlib.gettable("MyCompany.Aries.Game.Network.ServerManager");
+```
+**公共方法**
+```
+ServerManager.GetSingleton()
+服务管理单例类
+
+ServerManager:Init(host, port, username, tunnelClient)
+初始化创建服务器（并创建服务器管理员）
+
+参数
+   host:string -- ip地址
+   port:number -- 服务器端口
+   username:string --用户名
+   tunnelClient:class --类
+
+ServerManager:Shutdown()
+服务器关闭并清除用户
+
+```
+
