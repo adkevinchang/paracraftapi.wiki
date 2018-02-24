@@ -68,11 +68,24 @@ local WorldServer = commonlib.gettable("MyCompany.Aries.Game.Network.WorldServer
 **公共方法**
 ```
 WorldServer:Init(name, worldpath, server_manager, save_handler)
+空间世界服务的初始化
+
+参数
+   name:string -- 世界名
+   worldpath:string -- 空间地址
+   server_manager:class --服务器管理
+   save_handler:function --保存处理
+
 ------------------------
 
 WorldServer:OnExit()
+退出世界服务
+
 ------------------------
 
 WorldServer:CreateAdminPlayer()
+创建服务器主角
+
+------------------------
 ```
 
