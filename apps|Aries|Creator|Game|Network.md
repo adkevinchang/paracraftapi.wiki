@@ -1,11 +1,11 @@
 ## apps->Aries->Creator
 
-### WorldCommon
->世界通用函数类
+### NetworkMain
+>服务器操作入口类
 
 ```
-"(gl)script/apps/Aries/Creator/WorldCommon.lua"
-commonlib.gettable("MyCompany.Aries.Creator.WorldCommon")
+(gl)script/apps/Aries/Creator/Game/Network/NetworkMain.lua;
+local NetworkMain = commonlib.gettable("MyCompany.Aries.Game.Network.NetworkMain");
 ```
 
 **公共方法**
