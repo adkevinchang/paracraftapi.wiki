@@ -68,8 +68,11 @@ local WorldServer = commonlib.gettable("MyCompany.Aries.Game.Network.WorldServer
 **公共方法**
 ```
 WorldServer:Init(name, worldpath, server_manager, save_handler)
-
 ------------------------
+
+WorldServer:OnExit()
+------------------------
+
 WorldServer:CreateAdminPlayer()
 ```
 
